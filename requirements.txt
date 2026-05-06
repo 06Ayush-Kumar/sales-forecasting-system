@@ -1,0 +1,9 @@
+pandas
+numpy
+fastapi
+uvicorn
+xgboost
+statsmodels
+scikit-learn
+openpyxl
+joblib
