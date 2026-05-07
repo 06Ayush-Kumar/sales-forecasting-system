@@ -23,8 +23,11 @@ def forecast(req: ForecastRequest):
     ]
     X_test = last_row[features]
     try:
-        pred = model.predict(X_test)
-        prediction = [float(pred[0])] * 56
+       base = float(model.predict(X_test)[0])
+       prediction = []
+       for i in range(56):
+           value = base + (i * 1000)
+           prediction.append(value)
     except:
         prediction = model.forecast(56).tolist()
     return {
